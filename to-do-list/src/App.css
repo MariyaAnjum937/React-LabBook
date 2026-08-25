@@ -1,0 +1,174 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7fb;
+  color: #1f2937;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.todo-container {
+  width: 100%;
+  max-width: 550px;
+  background: white;
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #111827;
+}
+
+/* Input section */
+
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.input-section input {
+  flex: 1;
+  padding: 13px 15px;
+  font-size: 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 9px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.input-section input:focus {
+  border-color: #6366f1;
+}
+
+.input-section button {
+  padding: 13px 20px;
+  border: none;
+  border-radius: 9px;
+  background: #6366f1;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.input-section button:hover {
+  background: #4f46e5;
+}
+
+/* Tasks */
+
+.tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 15px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 9px;
+  transition: 0.2s;
+}
+
+.task:hover {
+  background: #f3f4f6;
+}
+
+.task span {
+  font-size: 16px;
+  cursor: pointer;
+  word-break: break-word;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.task button {
+  margin-left: 15px;
+  padding: 7px 12px;
+  border: none;
+  border-radius: 7px;
+  background: #ef4444;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.task button:hover {
+  background: #dc2626;
+}
+
+/* Bottom section */
+
+.count {
+  margin-top: 25px;
+  color: #6b7280;
+  font-size: 14px;
+  text-align: center;
+}
+
+.clear-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  border: none;
+  border-radius: 9px;
+  background: #111827;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.clear-btn:hover {
+  background: #374151;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .todo-container {
+    padding: 25px 20px;
+  }
+
+  h1 {
+    font-size: 27px;
+  }
+
+  .input-section {
+    flex-direction: column;
+  }
+
+  .input-section button {
+    width: 100%;
+  }
+}
