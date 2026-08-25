@@ -1,16 +1,65 @@
-# React + Vite
+# 📝 Todo List
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and interactive **Todo List** built with React to practice the fundamentals of state management and user interactions.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* ➕ Add new tasks
+* ✅ Mark tasks as completed
+* 🗑️ Delete individual tasks
+* 🧹 Clear all tasks at once
+* 🔢 Display the total number of tasks
+* 📱 Responsive and clean UI
 
-## React Compiler
+## 🛠️ Built With
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **React**
+* **JavaScript**
+* **CSS**
+* **Vite**
 
-## Expanding the ESLint configuration
+## 🧠 React Concepts Practiced
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This project was built while learning the basics of React, with a focus on:
+
+* `useState`
+* State management
+* Controlled inputs
+* `onChange` and `onClick` events
+* Rendering lists using `.map()`
+* Updating arrays using `.map()` and `.filter()`
+* Conditional styling
+* JavaScript objects and arrays
+
+## ⚙️ How It Works
+
+Tasks are stored in React state as an array of objects:
+
+```js
+{
+  id: 1,
+  text: "Study React",
+  completed: false
+}
+```
+
+When a task is added, completed, or deleted, the state is updated and React automatically re-renders the UI.
+
+## 🚀 Run Locally
+
+```bash
+git clone <your-repository-url>
+cd todo-list
+npm install
+npm run dev
+```
+
+Then open the local development URL provided by Vite.
+
+## 🎯 Purpose
+
+This project is part of my hands-on React learning journey. The goal was to understand how `useState` can be used to build interactive applications rather than just following tutorials.
+
+---
+
+**Next goal:** Continue building small React projects and gradually introduce more React concepts. 🚀
