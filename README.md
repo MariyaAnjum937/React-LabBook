@@ -1,5 +1,3 @@
-Yep 😭 the previous one was basically a **React textbook**. Let's make this an actual learning README — short, clean, and only the stuff you need to remember right now.
-
 # ⚛️ React Learning Notes
 
 My notes while learning React fundamentals.
@@ -38,7 +36,8 @@ Older tutorials often use:
 npx create-react-app my-app
 ```
 
-**Create React App is deprecated**, so Vite is preferred for new React projects.
+**Create React App (CRA) is deprecated and is no longer recommended for new React projects. It can also be slower to start and includes tooling that may be unnecessary for modern React development. Vite provides a faster and more lightweight development experience, so it is commonly preferred for new React projects.**
+
 
 ---
 
