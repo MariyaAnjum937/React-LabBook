@@ -36,7 +36,8 @@ Older tutorials often use:
 npx create-react-app my-app
 ```
 
-**Create React App is deprecated and often takes a long time to start the server and it has a lot of unncessary things which adds on to take time and start the server**, so Vite is preferred for new React projects.
+**Create React App (CRA) is deprecated and is no longer recommended for new React projects. It can also be slower to start and includes tooling that may be unnecessary for modern React development. Vite provides a faster and more lightweight development experience, so it is commonly preferred for new React projects.**
+
 
 ---
 
