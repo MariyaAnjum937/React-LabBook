@@ -1,5 +1,3 @@
-Yep 😭 the previous one was basically a **React textbook**. Let's make this an actual learning README — short, clean, and only the stuff you need to remember right now.
-
 # ⚛️ React Learning Notes
 
 My notes while learning React fundamentals.
