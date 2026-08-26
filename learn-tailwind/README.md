@@ -1,16 +1,18 @@
-# React + Vite
+# Tailwind CSS & UI Components Exploration 🎨
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small learning exercise where I explored **Tailwind CSS** and discovered how quickly it can be used to style and build UI components.
 
-Currently, two official plugins are available:
+## What I Learned
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Basics of **Tailwind CSS** and utility-first styling.
+- How easy it is to style elements directly using Tailwind classes.
+- How Tailwind can make building responsive and clean UIs much faster.
+- Explored **Dev UI component libraries** where ready-made components such as cards, buttons, and other UI elements can be copied and customized directly in a project.
 
-## React Compiler
+## Key Takeaway
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Tailwind CSS makes styling much more convenient by allowing styles to be written directly in the markup, while UI component libraries can speed up development by providing ready-to-use components.
 
-## Expanding the ESLint configuration
+## Status
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🔍 Exploration / Learning
