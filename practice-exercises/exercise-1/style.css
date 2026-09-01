@@ -1,0 +1,25 @@
+body{
+    margin : 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    font-size: 50px;
+    padding: 30px 80px;
+    border-radius: 20px;
+    border: none;
+    background-color: rgb(22, 163, 57);
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 10px 0 rgb(11, 243, 46);
+    transition: 0.1s;
+}
+
+button:active {
+    transform: translateY(10px);
+    box-shadow: 0 0 0 darkblue;
+}
