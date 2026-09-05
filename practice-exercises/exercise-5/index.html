@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="root"></div>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <script type="text/babel">
+
+        function UsableButton(props){
+            return (
+                <div>
+                    <button>{props.text}</button>
+                </div>
+                
+            );
+        }
+
+        function UsableTextbox(props){
+            return (
+                <div>
+                    <input 
+                    type={props.text}
+                    placeholder={props.text} 
+                    />
+                </div>
+            );
+        }
+
+        function LoginForm(){
+            return (
+                <>
+                    <UsableTextbox type="Email" text="Email"/>
+                    <UsableTextbox type="Password" text="Password"/>
+                    <UsableButton text="Login"/>
+                    <UsableButton text="SignUp"/>
+                </>
+            );
+        }
+
+
+        const App = (
+            <> 
+                <p>Hello, Welcome to my Website</p>
+                <LoginForm />
+            </>
+        )
+        
+        const container = document.getElementById('root');
+        const root = ReactDOM.createRoot(container);
+        root.render(App);
+    </script>
+</body>
+</html>
