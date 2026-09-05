@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="root"></div>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <script type="text/babel">
+        function UsableText(props){
+            return (
+                <p>{props.text}</p>
+            );
+        }
+        function UsableButton(props){
+            return (
+                <button>{props.text}</button>
+            );
+        }
+        function ProductDetails(props){
+            return(
+                <div style={{backgroundColor: props.backgroundColor,
+                        width: "250px",
+                        padding: "20px",
+                        margin: "40px",
+                        border: "1px solid black",
+                        display: "inline-block"
+                }}> 
+                <img src=
+                {props.imageSrc}
+                style={{ width: "100px" }}
+                />
+                <UsableText text={props.name} />
+                {props.discountPrice ? (
+                    <del>
+                        <UsableText text={`Price : ${props.price}`} />
+                    </del>
+                    ): (
+                        <UsableText text={`Price: ${props.price}`} />
+                    )
+                }
+                {props.discountPrice && (<UsableText text={`Discount price: ${props.discountPrice}`} />
+
+                )}
+                <UsableButton text="Add to Cart" />
+                </div>
+            );
+        }
+
+
+        const App = (
+            <>
+                <h1 style={{ textAlign: "center" }}>🛍️ My Mini Store</h1>
+                <ProductDetails
+                    imageSrc="cotton-socks.png"
+                    backgroundColor="beige"
+                    name="Cotton Socks"
+                    price="$10.90"
+                    discountPrice="$5.45"
+                />
+
+                <ProductDetails
+                    imageSrc="tennis-balls.png"
+                    backgroundColor="beige"
+                    name="Tennis balls"
+                    price="$6.00"
+                    discountPrice="$3.45"
+                />
+
+                <ProductDetails
+                    imageSrc="plain-t-shirt.png"
+                    backgroundColor="beige"
+                    name="Plain T-Shirt"
+                    price="$7.99"
+                    discountPrice="$4.45"
+                />
+
+                <ProductDetails
+                    imageSrc="wireless-headphones.webp"
+                    backgroundColor="beige"
+                    name="Wireless Headphones"
+                    price="$49.99"
+                    discountPrice="$39.99"
+                />
+
+                <ProductDetails
+                    imageSrc="coffee-mug.jpg"
+                    backgroundColor="beige"
+                    name="Coffee Mug"
+                    price="$12.99"
+                />
+
+                <ProductDetails
+                    imageSrc="backpack.jpg"
+                    backgroundColor="beige"
+                    name="Travel Backpack"
+                    price="$35.00"
+                    discountPrice="$27.99"
+                />
+
+                <ProductDetails
+                    imageSrc="watch.jpg"
+                    backgroundColor="beige"
+                    name="Smart Watch"
+                    price="$79.99"
+                />
+
+                <ProductDetails
+                    imageSrc="mouse.jpg"
+                    backgroundColor="beige"
+                    name="Gaming Mouse"
+                    price="$29.99"
+                    discountPrice="$24.99"
+                />
+
+                <ProductDetails
+                    imageSrc="bottle.jpg"
+                    backgroundColor="beige"
+                    name="Water Bottle"
+                    price="$15.00"
+                />
+            </>
+        )
+            
+        
+
+        const container = document.getElementById('root');
+        const root = ReactDOM.createRoot(container);
+        root.render(App);
+    </script>
+</body>
+</html>
